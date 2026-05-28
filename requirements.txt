@@ -1,0 +1,8 @@
+streamlit>=1.39,<2
+requests>=2.32,<3
+
+# Streamlit 会间接依赖 numpy。这里按 Python 版本显式约束，
+# 避免在 Windows 下用老版本 pip 时出现解析冲突。
+numpy>=1.24,<2; python_version < "3.9"
+numpy>=1.26,<2; python_version >= "3.9" and python_version < "3.13"
+numpy>=2,<3; python_version >= "3.13"
